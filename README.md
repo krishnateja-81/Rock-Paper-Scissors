@@ -22,3 +22,6 @@ I've poured my heart into creating this interactive game, implementing features 
 ## Technologies
 - React.js
 - css
+
+
+
