@@ -35,7 +35,7 @@ function App() {
     <div className="container">
       <div className="App">
         <div>
-          <h1>Rock Paper Scissors (preview)</h1>
+          <h1>Rock Paper Scissors (preview test) </h1>
           <center>
             <a href="/" className="btn btn-danger btn-lg" >
               Reset
